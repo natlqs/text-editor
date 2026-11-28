@@ -1,0 +1,9 @@
+[package]
+name = "text_editor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+iced = { version = "0.13.1", features = ["highlighter", "tokio"] }
+rfd = "0.15.1"
+tokio = { version = "1.42.0", features = ["fs", "rt"] }
